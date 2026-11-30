@@ -14,5 +14,5 @@ O script processa e ordena cronologicamente a série histórica, exibe o resumo 
 
 ```bash
 pip install pandas numpy matplotlib seaborn
-python projeto_visualizacao_usd_brl.py
+python projeto_visualizacao_da_informacao.py
 ```
