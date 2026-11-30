@@ -83,7 +83,7 @@ def gerar_plot1_temporal(df: pd.DataFrame) -> None:
         fontsize=13.5, fontweight='bold', pad=12
     )
     ax.set_xlabel('Ano', fontsize=11)
-    ax.set_ylabel('Cotação (R$ por US$ 1,00)', fontsize=11)
+    ax.set_ylabel('Cotação (Reais por US$ 1,00)', fontsize=11)
     ax.set_ylim(1.35, 4.50)
     ax.xaxis.set_major_locator(mdates.YearLocator())
     ax.xaxis.set_major_formatter(mdates.DateFormatter('%Y'))
